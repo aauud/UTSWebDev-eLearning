@@ -1,0 +1,302 @@
+/* CSS CONTAINER bootstrap untuk body dan footer */
+html {
+    box-sizing: border-box;
+  }
+  *, *:before, *:after {
+    box-sizing: inherit;
+  }
+
+.container-fluid {
+    padding: 0;
+}
+
+/* CSS NAVBAR bootstrap */
+nav a {
+    padding-left: 35px;
+}
+nav, nav form button {
+    height: 75px;
+}
+
+/* CSS button Join Now dan Read More biru */
+.btn {
+    border-radius: 0;
+    border: 0;
+}
+
+.btn-primary {
+    background-color: #06BBCC;
+}
+.btn-primary:hover {
+    background-color: #06BBCC;
+    filter: brightness(110%);
+}
+
+/* CSS tulisan CAROUSEL bootstrap */
+.carousel-caption {
+    text-align: start;
+    bottom: 20%;
+    width: 50%;
+}
+.carousel-caption a {
+    text-decoration: none;
+}
+.carousel .carousel-caption h5 {
+    color:#06BBCC;
+}
+.carousel .carousel-caption h1 {
+    font-weight: bold;
+    width: 80%;
+}
+.carousel-item img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.carousel-item img {
+    filter: brightness(40%);
+}
+
+/* CSS Layanan */
+.kotakan {
+    display: flex;
+    flex-wrap: wrap;
+}
+.kotakan .kotak {
+    flex: 21%;
+    margin: 7% 2%;
+    text-align: center;
+    padding: 20px;
+    background-color: #f0fbfc;
+}
+.kotakan .kotak img {
+    width: 20%;
+    height: auto;
+}
+.kotakan .kotak h5 {
+    padding: 20px 0 10px 0;
+}
+.kotakan .kotak:hover {
+    background-color: #06BBCC;
+}
+
+/* CSS Welcome to eLEARNING */
+.welcome {
+    display: flex;
+}
+.welcome .col-sm-4 {
+    flex: 1 0 auto;
+    margin-right: 80px;
+}
+.welcome img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+}
+.welcome h5 {
+    color: #06BBCC;
+    margin-top: 10px;
+}
+.welcome .points_welcome {
+    display: flex;
+    padding-bottom: 5%;
+}
+.welcome a {
+    text-decoration: none;
+}
+.pw_poin img {
+    width: 5%;
+    height: auto;
+    margin-right: 2%;
+}
+
+/* CSS Courses Categories */
+.cc {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 40px;
+}
+.cc h5 {
+    color: #06BBCC;
+}
+.cat .container {
+    width: 100%;
+    height: auto;
+}
+.cat .foto a h5 {
+    color: black;
+}
+.cat .container {
+    display: flex;
+    flex-wrap: wrap;
+}
+.cat_kiri, .cat_kanan {
+    display: flex;
+}
+.cat_kiri {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 45%;
+    gap: 10px;
+    padding-right: 20px;
+    margin-bottom: 10px;
+}
+.cat_kiri .foto {
+    flex: 100%;
+}
+.cat_kiri .foto:nth-child(2), .cat_kiri .foto:nth-child(3) {
+    flex: 175px;
+}
+.cat_kanan {
+    flex: 350px;
+}
+.keterangan {
+    background-color: white;
+    text-align: center;
+    position: absolute;
+    bottom: 1px;
+    right: 1px;
+    padding: 12px 10px 0 10px;
+}
+.keterangan p {
+    color: #06BBCC;
+}
+
+/* CSS Popular Courses */
+.card a {
+    text-decoration: none;
+    text-align: center;
+    flex: 0 1 auto;
+}
+.card-body {
+    background-color: #f0fbfc;
+    border-top: 1px solid lightsteelblue;
+}
+.card-body img {
+    width: 18px;
+    height: auto;
+}
+.card-body h5 {
+    font-size: 30px;
+    margin: 0;
+}  
+.card-body p:nth-child(3) {
+    font-size: 22px;
+}
+.card .carousel-caption {
+    width: 100%;
+    bottom: 45%;
+}
+
+/*  CSS Footer  */
+footer {
+    background-color: #181d38;
+    color: white;
+}
+.footer_atas {
+    padding: 20px 20px 0 0;
+    text-align: left;
+}
+.footer_atas, .footer_bawah {
+    display: flex;
+}
+.footer_atas, .footer_bawah, footer hr {
+    margin: 20px 40px 0 40px;
+}
+.footer_atas a {
+    text-decoration: none;
+}
+.footer_atas a, .footer_bawah a {
+    color: white;
+}
+.footer_atas h4 {
+    margin-bottom: 20px;
+}
+.fa1, .fa2, .fa3, .fa4 {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.fa1, .fa3 {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    flex: auto;
+}
+.fa1 img {
+    width: 8px;
+}
+.fa2 .btn_bulat  {
+    border: 1px solid white;
+    border-radius: 100%;
+    width: 35px;
+    height: 35px;
+    margin-right: 5px;
+    align-items: center;
+    display: flex;
+}
+.fa2 p {
+    line-height: 10px;
+}
+.fa2 p img {
+    width: 30px;
+    height: auto;
+    padding-right: 15px;
+}
+.fa3 img {
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    border: 3px solid #f0fbfc;
+}
+.fb_kiri, .fb_kanan {
+    flex: 50%;
+    margin: auto;
+}
+.fb_kanan {
+    text-align: right;
+}
+.fb_kanan menu a {
+    padding: 10px;
+    border-left: 1px solid white;
+}
+.fb_kanan menu a:nth-child(1) {
+    border-left: 0px;
+}
+
+/* LINK LOKAL */
+/* CSS Not Found */
+.nf img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    filter: brightness(40%);
+}
+.nf h1 {
+    text-align: center;
+    margin: 10% 0 20px 35%;
+    font-size: 50px;
+}
+.nf a {
+    color: #f0fbfc;
+}
+.nf ol {
+    margin: 0 0 10% 56%;
+}
+.pagenf {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 450px;
+    text-align: center;
+}
+.pagenf img {
+    width: 5%;
+    height: auto;
+}
+.pagenf button {
+    border-radius: 20px;
+    width: 15%;
+    height: 35px;
+    margin: 10px 0;
+}
